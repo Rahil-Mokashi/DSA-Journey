@@ -113,24 +113,6 @@ The following roadmap is the primary learning structure for this repository.
 - Basic recursion: printing 1 to N, sum of N numbers, factorial and Fibonacci.
 - Hashing: frequency counting, map, unordered_map, collisions and division method.
 
-#### Pattern Practice Programs
-
-The [Patterns](./01-Basics/Patterns/) folder contains C++ implementations for classic pattern problems.
-
-| File | Pattern |
-|---|---|
-| [pattern6.cpp](./01-Basics/Patterns/pattern6.cpp) | Decreasing rows of ascending numbers |
-| [pattern7.cpp](./01-Basics/Patterns/pattern7.cpp) | Centered star pyramid |
-| [pattern8.cpp](./01-Basics/Patterns/pattern8.cpp) | Inverted centered star pyramid |
-| [pattern9.cpp](./01-Basics/Patterns/pattern9.cpp) | Upper pyramid followed by inverted pyramid |
-| [pattern10.cpp](./01-Basics/Patterns/pattern10.cpp) | Increasing and decreasing star rows |
-| [pattern11.cpp](./01-Basics/Patterns/pattern11.cpp) | Alternating 0-1 triangular pattern |
-| [pattern12.cpp](./01-Basics/Patterns/pattern12.cpp) | Symmetric ascending and descending numbers |
-| [pattern13.cpp](./01-Basics/Patterns/pattern13.cpp) | Continuously increasing number rows |
-| [pattern14.cpp](./01-Basics/Patterns/pattern14.cpp) | Ascending uppercase alphabet rows |
-| [pattern15.cpp](./01-Basics/Patterns/pattern15.cpp) | Descending uppercase alphabet rows |
-| [pattern16.cpp](./01-Basics/Patterns/pattern16.cpp) | Repeated uppercase alphabet letters |
-
 ### Step 02 — Sorting Techniques
 
 - Selection Sort.
@@ -628,7 +610,17 @@ int main() {
 
 | Date | Problem | Topic | Difficulty | Solved With | Revision |
 |---|---|---|---|---|---|
-| — | — | — | — | — | — |
+| 01 December 2026 | [Pattern 6 - Decreasing Rows](./01-Basics/Patterns/pattern6.cpp) | Patterns | Easy | Independent | — |
+| 01 December 2026 | [Pattern 7 - Centered Star Pyramid](./01-Basics/Patterns/pattern7.cpp) | Patterns | Easy | Independent | — |
+| 01 December 2026 | [Pattern 8 - Inverted Star Pyramid](./01-Basics/Patterns/pattern8.cpp) | Patterns | Easy | Independent | — |
+| 01 December 2026 | [Pattern 9 - Double Pyramid](./01-Basics/Patterns/pattern9.cpp) | Patterns | Easy | Independent | — |
+| 01 December 2026 | [Pattern 10 - Increasing-Decreasing Stars](./01-Basics/Patterns/pattern10.cpp) | Patterns | Easy | Independent | — |
+| 01 December 2026 | [Pattern 11 - Alternating 0-1 Triangle](./01-Basics/Patterns/pattern11.cpp) | Patterns | Easy | Independent | — |
+| 01 December 2026 | [Pattern 12 - Symmetric Number Pattern](./01-Basics/Patterns/pattern12.cpp) | Patterns | Easy | Independent | — |
+| 01 December 2026 | [Pattern 13 - Continuous Number Pattern](./01-Basics/Patterns/pattern13.cpp) | Patterns | Easy | Independent | — |
+| 01 December 2026 | [Pattern 14 - Ascending Alphabets](./01-Basics/Patterns/pattern14.cpp) | Patterns | Easy | Independent | — |
+| 01 December 2026 | [Pattern 15 - Descending Alphabets](./01-Basics/Patterns/pattern15.cpp) | Patterns | Easy | Independent | — |
+| 01 December 2026 | [Pattern 16 - Repeated Alphabet Rows](./01-Basics/Patterns/pattern16.cpp) | Patterns | Easy | Independent | — |
 
 **Solved With:**
 - Independent
@@ -653,8 +645,8 @@ Only independently re-solvable problems count towards mastered problems.
 
 | Metric | Progress |
 |---|---:|
-| Total Problems Solved | 0 |
-| Independently Solved | 0 |
+| Total Problems Solved | 11 |
+| Independently Solved | 11 |
 | Solved With Hints | 0 |
 | Solved With Editorial | 0 |
 | Problems Revised | 0 |
