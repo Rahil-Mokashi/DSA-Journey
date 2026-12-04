@@ -1,12 +1,14 @@
 
 /*
-Problem: Print repeated uppercase alphabet letters by row.
+Problem: Print n rows where row i contains the same uppercase
+letter repeated i times, starting with A.
+
 Platform: Striver's A2Z DSA Course
 Problem Link: https://takeuforward.org/strivers-a2z-dsa-course/must-do-pattern-problems-before-starting-dsa/
 
 Approach:
-For row i, keep a character ch equal to 'A'+i and print it i+1
-times. Increment ch after each row.
+Start the row letter at A, print it i times on row i, then advance
+to the next letter. The sample uses n = 7.
 
 Output (for n = 7):
 A
@@ -17,15 +19,12 @@ EEEEE
 FFFFFF
 GGGGGGG
 
-Time Complexity:
-O(n^2)
-
-Space Complexity:
-O(1)
+Time Complexity: O(n^2)
+Space Complexity: O(1)
 
 Key Learning:
-Both the character and the number of times it is printed can be
-derived from the current row index.
+The row number determines how many copies to print, while a
+character counter advances once per row.
 */
 
 #include <bits/stdc++.h>

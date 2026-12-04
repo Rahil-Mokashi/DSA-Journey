@@ -1,12 +1,14 @@
 
 /*
-Problem: Print an increasing and then decreasing star pattern.
+Problem: Print rows of stars that grow from one to n stars, then
+shrink back to one star.
+
 Platform: Striver's A2Z DSA Course
 Problem Link: https://takeuforward.org/strivers-a2z-dsa-course/must-do-pattern-problems-before-starting-dsa/
 
 Approach:
-Calculate the number of stars for each row in the combined range
-from 1 to 2*n-1. Rows up to n increase; later rows decrease.
+Iterate over 2*n-1 rows. Use the row index as the star count in
+the first half and 2*n-i in the second half.
 
 Output (for n = 4):
 *
@@ -17,15 +19,12 @@ Output (for n = 4):
 **
 *
 
-Time Complexity:
-O(n^2)
-
-Space Complexity:
-O(1)
+Time Complexity: O(n^2)
+Space Complexity: O(1)
 
 Key Learning:
-The same formula can represent a complete increasing/decreasing
-pattern using one loop and one conditional.
+One loop and a conditional can describe both the increasing and
+decreasing halves of the pattern.
 */
 
 #include <bits/stdc++.h>

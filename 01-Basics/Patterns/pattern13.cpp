@@ -1,12 +1,14 @@
 
 /*
-Problem: Print a continuously increasing number pattern.
+Problem: Print a triangle of consecutive integers, continuing the
+count across row boundaries.
+
 Platform: Striver's A2Z DSA Course
 Problem Link: https://takeuforward.org/strivers-a2z-dsa-course/must-do-pattern-problems-before-starting-dsa/
 
 Approach:
-Keep one variable, start, and print it in every position of each
-row. Increment start after every printed number.
+Keep one counter for all rows. Print i values on row i and
+increment the counter after every value.
 
 Output (for n = 5):
 1
@@ -15,15 +17,12 @@ Output (for n = 5):
 7 8 9 10
 11 12 13 14 15
 
-Time Complexity:
-O(n^2)
-
-Space Complexity:
-O(1)
+Time Complexity: O(n^2)
+Space Complexity: O(1)
 
 Key Learning:
-One shared counter can continue across rows instead of resetting
-it for every row.
+A counter declared outside both loops preserves its value between
+rows.
 */
 
 #include <bits/stdc++.h>

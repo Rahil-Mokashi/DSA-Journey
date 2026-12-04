@@ -1,12 +1,15 @@
 
 /*
-Problem: Print descending uppercase alphabet rows.
+Problem: Print alphabet-prefix rows whose lengths decrease from
+n+1 characters to one character.
+
 Platform: Striver's A2Z DSA Course
 Problem Link: https://takeuforward.org/strivers-a2z-dsa-course/must-do-pattern-problems-before-starting-dsa/
 
 Approach:
-Start i at n and decrease it to zero. For each row, print
-characters from 'A' through 'A'+i.
+Count the outer-loop index down from n to 0. For each row, print
+the characters from 'A' through 'A'+i. The sample uses n = 15,
+which keeps the output within A-Z.
 
 Output (for n = 15):
 ABCDEFGHIJKLMNOP
@@ -26,15 +29,12 @@ ABC
 AB
 A
 
-Time Complexity:
-O(n^2)
-
-Space Complexity:
-O(1)
+Time Complexity: O(n^2)
+Space Complexity: O(1)
 
 Key Learning:
-Decreasing the outer loop limit changes the character range printed
-on each successive row.
+Reducing the character endpoint by one on each row produces the
+descending row lengths.
 */
 
 #include <bits/stdc++.h>

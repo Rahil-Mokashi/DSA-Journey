@@ -1,12 +1,13 @@
 
 /*
-Problem: Print an alternating 0-1 triangular pattern.
+Problem: Print a triangular pattern of alternating 0s and 1s.
+
 Platform: Striver's A2Z DSA Course
 Problem Link: https://takeuforward.org/strivers-a2z-dsa-course/must-do-pattern-problems-before-starting-dsa/
 
 Approach:
-Set the starting value to 1 for odd rows and 0 for even rows.
-Alternate the value after printing each position in the row.
+Start odd-numbered rows with 1 and even-numbered rows with 0.
+Flip the value after printing each position.
 
 Output (for n = 6):
 1
@@ -16,15 +17,12 @@ Output (for n = 6):
 10101
 010101
 
-Time Complexity:
-O(n^2)
-
-Space Complexity:
-O(1)
+Time Complexity: O(n^2)
+Space Complexity: O(1)
 
 Key Learning:
-The first value of each row depends on row parity, and every
-following value is the opposite of the previous value.
+Row parity determines the first value; each following value is
+the opposite of the one before it.
 */
 
 #include <bits/stdc++.h>

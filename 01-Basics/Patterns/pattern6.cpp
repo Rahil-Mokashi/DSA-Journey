@@ -1,11 +1,12 @@
 /*
-Problem: Print decreasing rows of ascending numbers.
+Problem: Print n rows of numbers, starting with 1 through n and
+shortening each successive row by one number.
+
 Platform: Striver's A2Z DSA Course
 Problem Link: https://takeuforward.org/strivers-a2z-dsa-course/must-do-pattern-problems-before-starting-dsa/
 
 Approach:
-For each row i (1-indexed), print numbers from 1 to n-i+1.
-The row width decreases by one until only 1 is printed.
+For each 1-indexed row i, print the sequence from 1 through n-i+1.
 
 Output (for n = 6):
 123456
@@ -15,16 +16,11 @@ Output (for n = 6):
 12
 1
 
-Time Complexity:
-O(n^2)
-
-Space Complexity:
-O(1)
+Time Complexity: O(n^2)
+Space Complexity: O(1)
 
 Key Learning:
-The inner loop bound n-i+1 connects the pattern width to the
-current row index. This is useful for loops where the range
-decreases as the row number increases.
+Using n-i+1 as the inner-loop bound shortens each row as i grows.
 */
 
 #include <bits/stdc++.h>

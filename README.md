@@ -587,6 +587,9 @@ Problem Link:
 Approach:
 Explain the algorithmic pattern and logic.
 
+Example / Output:
+Show a representative input and the output produced by the implementation.
+
 Time Complexity:
 O(...)
 
@@ -595,6 +598,10 @@ O(...)
 
 Key Learning:
 What did I learn from this problem?
+
+Note:
+Keep examples and complexity aligned with the implementation. Mark unfinished
+implementations explicitly instead of documenting them as solved.
 */
 
 #include <bits/stdc++.h>
@@ -621,13 +628,26 @@ int main() {
 | 01 December 2026 | [Pattern 14 - Ascending Alphabets](./01-Basics/Patterns/pattern14.cpp) | Patterns | Easy | Independent | — |
 | 01 December 2026 | [Pattern 15 - Descending Alphabets](./01-Basics/Patterns/pattern15.cpp) | Patterns | Easy | Independent | — |
 | 01 December 2026 | [Pattern 16 - Repeated Alphabet Rows](./01-Basics/Patterns/pattern16.cpp) | Patterns | Easy | Independent | — |
+| Not recorded | [Reverse Number](./01-Basics/Basic-Maths/reverse_no.cpp) | Basic Maths | Easy | Not recorded | — |
+| Not recorded | [Palindrome Number](./01-Basics/Basic-Maths/plaindrome.cpp) | Basic Maths | Easy | Not recorded | — |
+| Not recorded | [Largest Digit](./01-Basics/Basic-Maths/largest_digit.cpp) | Basic Maths | Easy | Not recorded | — |
+| Not recorded | [Factorial](./01-Basics/Basic-Maths/factorial_no.cpp) | Basic Maths | Easy | Not recorded | — |
+| Not recorded | [Count Digits](./01-Basics/Basic-Maths/count_all_digits.cpp) | Basic Maths | Easy | Not recorded | — |
+| Not recorded | [Count Odd Digits](./01-Basics/Basic-Maths/count_all_odd_digits.cpp) | Basic Maths | Easy | Not recorded | — |
+| Not recorded | [Armstrong Number](./01-Basics/Basic-Maths/armstrong.cpp) | Basic Maths | Easy | Not recorded | — |
 
 **Solved With:**
 - Independent
 - Hint
 - Editorial / Solution
+- Not recorded
 
 Only independently re-solvable problems count towards mastered problems.
+
+The [Pattern 17 source](./01-Basics/Patterns/pattern17.cpp) is still in progress:
+its current output does not match the centered alphabet pyramid. The
+[Perfect Number source](./01-Basics/Basic-Maths/perfect_no.cpp) does not yet
+contain an implementation. Neither is included in the solved totals.
 
 ---
 
@@ -645,7 +665,7 @@ Only independently re-solvable problems count towards mastered problems.
 
 | Metric | Progress |
 |---|---:|
-| Total Problems Solved | 11 |
+| Total Problems Solved | 18 |
 | Independently Solved | 11 |
 | Solved With Hints | 0 |
 | Solved With Editorial | 0 |
